@@ -1,4 +1,4 @@
-package br.com.system.rh.domain.model;
+package br.com.system.rh.domain.model.session;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

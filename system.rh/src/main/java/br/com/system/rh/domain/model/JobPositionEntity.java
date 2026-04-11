@@ -18,8 +18,13 @@ public class JobPositionEntity implements Serializable {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    private String id;
+    @Column(name = "job_position_id")
+    private String jobPositionId;
+
+    @Column(name = "title")
     private String title;
+
+    @Column(name = "description")
     private String description;
 
     @ManyToOne

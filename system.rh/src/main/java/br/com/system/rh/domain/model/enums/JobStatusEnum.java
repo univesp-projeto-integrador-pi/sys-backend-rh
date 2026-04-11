@@ -5,7 +5,7 @@ import lombok.Getter;
 
 @Getter
 @AllArgsConstructor
-public enum JobStatusEnum{
+public enum JobStatusEnum {
 
     OPEN(1L, "OPEN"),
     CLOSED(2L, "CLOSED"),

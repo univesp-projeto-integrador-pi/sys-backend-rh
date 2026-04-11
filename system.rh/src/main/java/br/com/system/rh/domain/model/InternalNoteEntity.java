@@ -36,6 +36,6 @@ public class InternalNoteEntity implements Serializable {
     private JobApplicationEntity application;
 
     @ManyToOne
-    @JoinColumn(name = "author_id")
+    @JoinColumn(name = "user_id")
     private UserEntity author;
 }

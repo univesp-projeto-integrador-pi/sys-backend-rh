@@ -23,9 +23,9 @@ public class DepartmentEntity implements Serializable {
     @Column(name = "department_name", unique = true)
     private String departmentName;
 
-    @OneToMany(mappedBy = "department")
+    @OneToMany(mappedBy = "departmentEntity")
     private List<InternalProfileEntity> internalProfiles;
 
-    @OneToMany(mappedBy = "department")
+    @OneToMany(mappedBy = "departmentEntity")
     private List<JobPositionEntity> positions;
 }

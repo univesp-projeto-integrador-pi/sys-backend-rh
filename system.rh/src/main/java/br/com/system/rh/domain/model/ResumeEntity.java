@@ -17,11 +17,16 @@ public class ResumeEntity implements Serializable {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    private String id;
-    @Column(columnDefinition = "TEXT")
+    @Column(name = "resume_id", nullable = false, updatable = false)
+    private String resumeId;
+
+    @Column(name = "summary")
     private String summary;
+
+    @Column(name = "file_url")
     private String fileUrl;
-    @Column(columnDefinition = "TEXT")
+
+    @Column(name = "raw_text")
     private String rawText;
 
     @OneToOne

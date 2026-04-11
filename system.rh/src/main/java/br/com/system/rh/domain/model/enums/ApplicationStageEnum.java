@@ -16,5 +16,4 @@ public enum ApplicationStageEnum {
 
     private final Long applicationStageEnumId;
     private final String applicationStageDescription;
-
 }

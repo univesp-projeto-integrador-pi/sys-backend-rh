@@ -1,5 +1,6 @@
-package br.com.system.rh.domain.model;
+package br.com.system.rh.domain.model.session;
 
+import br.com.system.rh.domain.model.UserEntity;
 import jakarta.persistence.*;
 import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;

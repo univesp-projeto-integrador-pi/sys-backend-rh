@@ -7,7 +7,6 @@ import org.hibernate.annotations.CreationTimestamp;
 
 import java.io.Serializable;
 import java.time.LocalDateTime;
-import java.util.List;
 
 @Entity
 @Getter
@@ -20,13 +19,15 @@ public class JobApplicationEntity implements Serializable {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    private String id;
+    @Column(name = "job_application_id")
+    private String jobApplicationId;
 
     @ManyToOne
     @JoinColumn(name = "current_stage_id")
     private ApplicationStageEntity currentStage;
 
     @CreationTimestamp
+    @Column(name = "applied_at")
     private LocalDateTime appliedAt;
 
     @ManyToOne
@@ -37,6 +38,4 @@ public class JobApplicationEntity implements Serializable {
     @JoinColumn(name = "position_id")
     private JobPositionEntity position;
 
-    @OneToMany(mappedBy = "application", cascade = CascadeType.ALL)
-    private List<InternalNoteEntity> notes;
 }

@@ -1,5 +1,7 @@
 package br.com.system.rh.domain.model;
 
+import br.com.system.rh.domain.model.session.RefreshTokenEntity;
+import br.com.system.rh.domain.model.session.RoleEntity;
 import jakarta.persistence.*;
 import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;
@@ -29,8 +31,8 @@ public class UserEntity implements Serializable {
     @Column(name = "user_email", unique = true)
     private String userEmail;
 
-    @Column(name = "password")
-    private String password;
+    @Column(name = "hash_password")
+    private String hashPassword;
 
     @ManyToOne
     @JoinColumn(name = "role_id")
@@ -47,7 +49,6 @@ public class UserEntity implements Serializable {
     @OneToMany(mappedBy = "author")
     private List<InternalNoteEntity> notes;
 
-    @OneToMany(mappedBy = "user", cascade = CascadeType.ALL)
-    @Column(name = "refresh_token")
+    @OneToMany(mappedBy = "userEntity", cascade = CascadeType.ALL)
     private List<RefreshTokenEntity> refreshToken;
 }

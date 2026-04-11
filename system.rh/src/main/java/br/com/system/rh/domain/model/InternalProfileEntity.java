@@ -36,10 +36,10 @@ public class InternalProfileEntity implements Serializable {
 
     // Autorrelacionamento: Gerente
     @ManyToOne
-    @JoinColumn(name = "manager_id")
+    @JoinColumn(name = "manager")
     private InternalProfileEntity manager;
 
     // Autorrelacionamento: Subordinados
-    @OneToMany(mappedBy = "manager_id")
+    @OneToMany(mappedBy = "manager")
     private List<InternalProfileEntity> subordinates;
 }

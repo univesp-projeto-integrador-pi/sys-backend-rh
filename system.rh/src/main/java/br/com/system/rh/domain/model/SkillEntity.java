@@ -23,6 +23,6 @@ public class SkillEntity implements Serializable {
     @Column(name = "skill_name", unique = true)
     private String skillName;
 
-    @OneToMany(mappedBy = "skill")
+    @OneToMany(mappedBy = "skillEntity")
     private List<ResumeSkillEntity> resumes;
 }
