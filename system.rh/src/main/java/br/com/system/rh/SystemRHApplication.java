@@ -4,10 +4,12 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class Application {
+public class SystemRHApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(Application.class, args);
+	private SystemRHApplication(){}
+
+	static void main(String[] args) {
+		SpringApplication.run(SystemRHApplication.class, args);
 	}
 
 }
