@@ -1,7 +1,7 @@
 package br.com.system.rh.domain.adapter;
 
 import br.com.system.rh.domain.model.JobPositionEntity;
-import br.com.system.rh.domain.model.response.JobPositionResponse;
+import br.com.system.rh.application.controller.response.JobPositionResponse;
 
 public class JobPositionEntity2JobPositionResponse {
 

@@ -1,7 +1,7 @@
 package br.com.system.rh.domain.service;
 
-import br.com.system.rh.domain.model.request.JobPositionRequest;
-import br.com.system.rh.domain.model.response.JobPositionResponse;
+import br.com.system.rh.application.controller.request.JobPositionRequest;
+import br.com.system.rh.application.controller.response.JobPositionResponse;
 
 import java.util.List;
 

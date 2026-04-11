@@ -1,4 +1,4 @@
-package br.com.system.rh.domain.model.response;
+package br.com.system.rh.application.controller.response;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.AllArgsConstructor;
@@ -11,15 +11,15 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @JsonInclude(JsonInclude.Include.NON_NULL)
-public class JobPositionResponse {
+public class UserResponse {
 
-    private String jobPositionId;
-    private String title;
-    private String description;
-    private Long statusId;
-    private String statusName;
-    private String departmentId;
-    private String departmentName;
+    private String userId;
+    private String username;
+    private String userEmail;
+    private String token;
+    private String messageDetail;
+    private String roleGrantedAuthority;
     private String createdAt;
     private String updatedAt;
+
 }

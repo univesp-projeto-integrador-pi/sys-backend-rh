@@ -2,13 +2,13 @@ package br.com.system.rh.domain.service.impl;
 
 import br.com.system.rh.application.exceptions.BusinessValidationException;
 import br.com.system.rh.domain.model.UserEntity;
-import br.com.system.rh.domain.model.request.UserRequest;
-import br.com.system.rh.domain.model.response.StandardErrorResponse;
-import br.com.system.rh.domain.model.response.UserResponse;
+import br.com.system.rh.application.controller.request.UserRequest;
+import br.com.system.rh.application.controller.response.StandardErrorResponse;
+import br.com.system.rh.application.controller.response.UserResponse;
 import br.com.system.rh.domain.repository.UserRepository;
-import br.com.system.rh.domain.security.jwt.JwtTokenGenerator;
+import br.com.system.rh.application.security.jwt.JwtTokenGenerator;
 import br.com.system.rh.domain.service.UserAuthService;
-import br.com.system.rh.domain.service.spring.UserDetailsImpl;
+import br.com.system.rh.domain.service.impl.spring.UserDetailsImpl;
 import br.com.system.rh.domain.utils.LocalDateTimeUtil;
 import br.com.system.rh.domain.validation.ValidatorComponent;
 import lombok.RequiredArgsConstructor;
@@ -18,7 +18,6 @@ import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;
-import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 

@@ -1,4 +1,4 @@
-package br.com.system.rh.domain.model.request;
+package br.com.system.rh.application.controller.request;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

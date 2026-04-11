@@ -1,6 +1,6 @@
-package br.com.system.rh.domain.security.jwt;
+package br.com.system.rh.application.security.jwt;
 
-import br.com.system.rh.domain.service.spring.UserDetailsImpl;
+import br.com.system.rh.domain.service.impl.spring.UserDetailsImpl;
 import io.jsonwebtoken.ExpiredJwtException;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.MalformedJwtException;

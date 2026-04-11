@@ -5,7 +5,7 @@
 //import br.com.system.rh.domain.model.JobPositionEntity;
 //import br.com.system.rh.domain.model.DepartmentEntity;
 //import br.com.system.rh.domain.model.status.JobStatusEntity;
-//import br.com.system.rh.domain.model.request.JobPositionRequest;
+//import br.com.system.rh.application.controller.request.JobPositionRequest;
 //import br.com.system.rh.domain.model.response.JobPositionResponse;
 //import br.com.system.rh.domain.repository.JobPositionRepository;
 //import br.com.system.rh.domain.service.DepartmentService;

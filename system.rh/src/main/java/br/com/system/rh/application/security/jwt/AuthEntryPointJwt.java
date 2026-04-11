@@ -1,4 +1,4 @@
-package br.com.system.rh.domain.security.jwt;
+package br.com.system.rh.application.security.jwt;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import jakarta.servlet.http.HttpServletRequest;

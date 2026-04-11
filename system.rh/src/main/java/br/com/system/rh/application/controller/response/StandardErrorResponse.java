@@ -1,4 +1,4 @@
-package br.com.system.rh.domain.model.response;
+package br.com.system.rh.application.controller.response;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.AllArgsConstructor;

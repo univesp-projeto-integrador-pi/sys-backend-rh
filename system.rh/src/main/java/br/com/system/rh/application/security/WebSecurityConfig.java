@@ -1,9 +1,9 @@
-package br.com.system.rh.domain.security;
+package br.com.system.rh.application.security;
 
-import br.com.system.rh.domain.security.jwt.AuthEntryPointJwt;
-import br.com.system.rh.domain.security.jwt.AuthTokenFilter;
-import br.com.system.rh.domain.security.jwt.JwtTokenGenerator;
-import br.com.system.rh.domain.service.spring.UserDetailsServiceImpl;
+import br.com.system.rh.application.security.jwt.AuthEntryPointJwt;
+import br.com.system.rh.application.security.jwt.AuthTokenFilter;
+import br.com.system.rh.application.security.jwt.JwtTokenGenerator;
+import br.com.system.rh.domain.service.impl.spring.UserDetailsServiceImpl;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
