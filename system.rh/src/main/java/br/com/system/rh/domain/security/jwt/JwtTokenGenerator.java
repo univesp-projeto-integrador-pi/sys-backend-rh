@@ -28,30 +28,30 @@ public class JwtTokenGenerator {
   @Value("${app.jwtExpirationMs}")
   private int jwtExpirationMs;
 
-    public String generateJwtToken(Authentication authentication) {
+  public String generateJwtToken(Authentication authentication) {
 
-        UserDetailsImpl userPrincipal = (UserDetailsImpl) authentication.getPrincipal();
+    UserDetailsImpl userPrincipal = (UserDetailsImpl) authentication.getPrincipal();
 
-        assert userPrincipal != null;
-        List<String> roles = userPrincipal.getAuthorities().stream()
+    assert userPrincipal != null;
+    List<String> role = userPrincipal.getAuthorities().stream()
                 .map(GrantedAuthority::getAuthority)
                 .toList();
 
-        return Jwts.builder()
-                .subject(userPrincipal.getUserEmail())
-                .claim("profileId", userPrincipal.getUserId())
-                .claim("profileEmail", userPrincipal.getUserEmail())
-                .claim("roles", roles)
-                .issuedAt(new Date())
-                .expiration(new Date((new Date()).getTime() + jwtExpirationMs))
-                .signWith(getSigningKey())
-                .compact();
-    }
+    return Jwts.builder()
+            .subject(userPrincipal.getUserEmail())
+            .claim("userId", userPrincipal.getUserId())
+            .claim("userEmail", userPrincipal.getUserEmail())
+            .claim("role", role)
+            .issuedAt(new Date())
+            .expiration(new Date((new Date()).getTime() + jwtExpirationMs))
+            .signWith(getSigningKey())
+            .compact();
+  }
 
-    private Key getSigningKey() {
-        byte[] keyBytes = this.jwtSecret.getBytes(StandardCharsets.UTF_8);
-        return Keys.hmacShaKeyFor(keyBytes);
-    }
+  private Key getSigningKey() {
+    byte[] keyBytes = this.jwtSecret.getBytes(StandardCharsets.UTF_8);
+    return Keys.hmacShaKeyFor(keyBytes);
+  }
 
   public String getUserNameFromJwtToken(String token) {
     return Jwts.parser()
