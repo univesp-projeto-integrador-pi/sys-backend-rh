@@ -1,6 +1,5 @@
 package br.com.system.rh.domain.model;
 
-import br.com.system.rh.domain.model.session.RefreshTokenEntity;
 import br.com.system.rh.domain.model.session.RoleEntity;
 import jakarta.persistence.*;
 import lombok.*;
@@ -49,6 +48,4 @@ public class UserEntity implements Serializable {
     @OneToMany(mappedBy = "author")
     private List<InternalNoteEntity> notes;
 
-    @OneToMany(mappedBy = "userEntity", cascade = CascadeType.ALL)
-    private List<RefreshTokenEntity> refreshToken;
 }

@@ -10,7 +10,7 @@ public class RoleEnum2RoleEntity {
     public static RoleEntity convert(RoleEnum roleEnum){
         return RoleEntity.builder()
                 .roleId(roleEnum.getRoleEnumId())
-                .roleDescription(roleEnum.getRoleDescription())
+                .roleGrantedAuthority(roleEnum.getRoleGrantedAuthority())
                 .build();
     }
 

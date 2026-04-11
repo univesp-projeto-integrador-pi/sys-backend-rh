@@ -21,6 +21,6 @@ public class RoleEntity implements Serializable {
     @Column(name = "role_id")
     private Long roleId;
 
-    @Column(name = "role_description")
-    private String roleDescription;
+    @Column(name = "role_granted_authority")
+    private String roleGrantedAuthority;
 }
