@@ -12,7 +12,7 @@ import java.util.List;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-@Table(name = "internal_profiles")
+@Table(name = "tb_internal_profile")
 public class InternalProfileEntity implements Serializable {
 
     @Id

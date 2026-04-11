@@ -13,7 +13,7 @@ import java.util.List;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-@Table(name = "tb_job_positions")
+@Table(name = "tb_job_position")
 public class JobPositionEntity implements Serializable {
 
     @Id

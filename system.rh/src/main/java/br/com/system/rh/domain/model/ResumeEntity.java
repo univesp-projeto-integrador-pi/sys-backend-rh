@@ -1,18 +1,18 @@
 package br.com.system.rh.domain.model;
 
 import jakarta.persistence.*;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 
 import java.io.Serializable;
 import java.util.List;
 
 @Entity
-@Table(name = "resumes")
 @Getter
 @Setter
+@Builder
 @NoArgsConstructor
+@AllArgsConstructor
+@Table(name = "tb_resume")
 public class ResumeEntity implements Serializable {
 
     @Id

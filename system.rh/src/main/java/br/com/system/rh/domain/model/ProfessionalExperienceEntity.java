@@ -12,7 +12,7 @@ import java.time.LocalDate;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-@Table(name = "professional_experiences")
+@Table(name = "tb_professional_experience")
 public class ProfessionalExperienceEntity implements Serializable {
 
     @Id

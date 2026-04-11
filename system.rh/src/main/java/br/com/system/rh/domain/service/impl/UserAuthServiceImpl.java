@@ -9,6 +9,7 @@ import br.com.system.rh.domain.repository.UserRepository;
 import br.com.system.rh.domain.security.jwt.JwtTokenGenerator;
 import br.com.system.rh.domain.service.UserAuthService;
 import br.com.system.rh.domain.service.spring.UserDetailsImpl;
+import br.com.system.rh.domain.utils.LocalDateTimeUtil;
 import br.com.system.rh.domain.validation.ValidatorComponent;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -49,7 +50,7 @@ public class UserAuthServiceImpl implements UserAuthService {
                     .userId(userEntity.getUserId())
                     .username(userEntity.getUsername())
                     .userEmail(userEntity.getUserEmail())
-                    .createdAt(userEntity.getCreatedAt())
+                    .createdAt(LocalDateTimeUtil.format(userEntity.getCreatedAt()))
                     .messageDetail("Usuário criado, mas ainda sem roles de acesso, verifique com seu gestor de TI")
                     .build();
 
