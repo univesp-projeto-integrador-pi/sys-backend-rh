@@ -4,7 +4,7 @@ import br.com.system.rh.application.controller.response.StandardErrorResponse;
 
 public class BusinessValidationException extends RuntimeException {
 
-    private StandardErrorResponse errorResponse;
+    private transient StandardErrorResponse errorResponse;
 
     public BusinessValidationException(String message) {
         super(message);

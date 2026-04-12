@@ -5,7 +5,9 @@ import br.com.system.rh.application.controller.response.JobPositionResponse;
 
 public class JobPositionEntity2JobPositionResponse {
 
-    private JobPositionEntity2JobPositionResponse(){}
+    private JobPositionEntity2JobPositionResponse(){
+        throw new UnsupportedOperationException("Erro. Classe utilitária, não permite instanciação");
+    }
 
     public static JobPositionResponse convert(JobPositionEntity entity) {
         return JobPositionResponse.builder()

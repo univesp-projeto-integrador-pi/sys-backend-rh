@@ -13,6 +13,6 @@ public class JobPositionRequest {
 
     private String title;
     private String description;
-    private String statusId;
     private String departmentId;
+    private Long statusId;
 }
