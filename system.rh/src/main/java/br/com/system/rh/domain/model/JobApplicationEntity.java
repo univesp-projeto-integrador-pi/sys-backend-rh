@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-@Table(name = "tb_job_applications")
+@Table(name = "tb_job_application")
 public class JobApplicationEntity implements Serializable {
 
     @Id

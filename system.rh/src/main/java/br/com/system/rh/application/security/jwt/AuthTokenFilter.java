@@ -1,4 +1,4 @@
-package br.com.system.rh.domain.security.jwt;
+package br.com.system.rh.application.security.jwt;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

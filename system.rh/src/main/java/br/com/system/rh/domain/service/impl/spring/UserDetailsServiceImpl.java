@@ -1,4 +1,4 @@
-package br.com.system.rh.domain.service.spring;
+package br.com.system.rh.domain.service.impl.spring;
 
 import br.com.system.rh.domain.model.UserEntity;
 import br.com.system.rh.domain.repository.UserRepository;
